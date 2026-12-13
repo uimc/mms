@@ -1,302 +1,297 @@
 <!DOCTYPE html>
 <html lang="en">
-  
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#C11727">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mike's Meatshack</title>
+  <meta name="description" content="Come try some of our famous meats, only at Mike's Meatshack™ and participating partners.">
+  <meta name="theme-color" content="#c11727">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+  <link rel="manifest" href="favicon/site.webmanifest">
+  <link rel="mask-icon" href="favicon/safari-pinned-tab.svg" color="#d41b2c">
+  <link rel="shortcut icon" href="favicon/favicon.ico">
+  <meta name="msapplication-TileColor" content="#d41b2c">
+  <meta name="msapplication-config" content="favicon/browserconfig.xml">
+</head>
+<body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14.5 8.5V6.8c0-.7.5-1 1.2-1H17V3h-2.2C12.1 3 11 4.6 11 6.6v1.9H9v2.7h2V21h2.8v-9.8h2.3l.4-2.7h-2.7z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5zm8 1.8H8A3.2 3.2 0 0 0 4.8 8v8A3.2 3.2 0 0 0 8 19.2h8A3.2 3.2 0 0 0 19.2 16V8A3.2 3.2 0 0 0 16 4.8zM12 8.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 1.6a2.2 2.2 0 1 0 2.2 2.2A2.2 2.2 0 0 0 12 9.8zM17.3 6.5a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1z"/></symbol>
+    <symbol id="i-twitter" viewBox="0 0 24 24"><path d="M21.5 6.2a7.2 7.2 0 0 1-2.1.6 3.6 3.6 0 0 0 1.6-2 7.2 7.2 0 0 1-2.3.9 3.6 3.6 0 0 0-6.2 3.3A10.2 10.2 0 0 1 3.9 5.1a3.6 3.6 0 0 0 1.1 4.8 3.6 3.6 0 0 1-1.6-.5v.1a3.6 3.6 0 0 0 2.9 3.5 3.6 3.6 0 0 1-1.6.1 3.6 3.6 0 0 0 3.4 2.5A7.3 7.3 0 0 1 3 17.6a10.2 10.2 0 0 0 5.5 1.6c6.6 0 10.3-5.5 10.3-10.3v-.5a7.3 7.3 0 0 0 1.7-1.2z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7.2 3.6h2.4l1.2 3.1-1.7 1a12.2 12.2 0 0 0 5.6 5.6l1-1.7 3.1 1.2v2.4a1.8 1.8 0 0 1-2 1.8A14.6 14.6 0 0 1 4.4 5.6a1.8 1.8 0 0 1 1.8-2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3.5 6.5h17v11h-17v-11zm1.6 1.4 6.9 4.6 6.9-4.6H5.1z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5A8.5 8.5 0 0 0 12 3.5zm.9 4.2v4.6l3.2 1.9-.9 1.5-4.1-2.4V7.7h1.8z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2.8a6.2 6.2 0 0 0-6.2 6.2c0 4.7 6.2 12.2 6.2 12.2s6.2-7.5 6.2-12.2A6.2 6.2 0 0 0 12 2.8zm0 8.4a2.2 2.2 0 1 1 2.2-2.2 2.2 2.2 0 0 1-2.2 2.2z"/></symbol>
+  </svg>
 
-    <title>Mike's Meatshack</title>
-    <link href="css/bootstrap4.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.3/font/bootstrap-icons.css">
-    <link href="css/style.css" rel="stylesheet">
+  <a class="skip" href="#content">Skip to content</a>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
-
-    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
-    <link rel="manifest" href="favicon/site.webmanifest">
-    <link rel="mask-icon" href="favicon/safari-pinned-tab.svg" color="#d41b2c">
-    <link rel="shortcut icon" href="favicon/favicon.ico">
-    <meta name="msapplication-TileColor" content="#ffffff">
-    <meta name="msapplication-config" content="favicon/browserconfig.xml">
-    <meta name="theme-color" content="#ffffff">
-  </head>
-  
-  <body>
-
-    <div class="sticky">
-      <div class="top-header">
-        <div class="container">
-          <div class="row">
-            <div class="col-xl-4 col-lg-4 col-md-4 col-5">
-              <div class="top-social">
-                <ul class="listnone-nav-left">
-                  <li><a href="#fb"><i class="bi bi-facebook"></i></a></li>
-                  <li><a href="#ig"><i class="bi bi-instagram"></i></a></li>
-                  <li><a href="#tw"><i class="bi bi-twitter"></i></a></li>
-                </ul>
-              </div>
-            </div>
-            <div class="col-xl-8 col-lg-8 col-md-8 col-7">
-              <div class="top-text"> 
-                <ul class="listnone-nav-right">
-                  <li class="text-block call-block d-none d-md-block"><i class="bi bi-telephone-fill"></i>&nbsp;&nbsp; 423-707-6900</li>
-                  <li class="text-block mail-block d-none d-lg-block"><i class="bi bi-envelope-fill"></i>&nbsp;&nbsp; mike@mikesmeatshack.com</li>
-                  <li class="text-block time-block"><i class="bi bi-calendar-check"></i>&nbsp;&nbsp; Wed-Sat 11am-8pm</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="header">
-        <div class="container">
-          <div class="row">
-            <div class="col-xl-5 col-lg-5 col-md-5 col-12">
-              <div id="header-logo"> 
-                <a href="#"><img src="images/logo.png" class="logo " alt=""></a>
-              </div>
-            </div>
-            <div class="col-xl-7 col-lg-7 col-md-7 col-12">
-              <div id="navigation">
-                <ul>
-                  <li><a href="#menu" title="Menu">Menu</a></li>
-                  <li class="d-none d-lg-block"><a href="#services" title="Services">Services</a></li>
-                  <li><a href="#reviews" title="Reviews">Reviews</a></li>
-                  <li><a href="#contact" title="Contact">Contact</a> </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
+  <header class="site-header" id="top">
+    <div class="topbar">
+      <div class="wrap topbar-inner">
+        <ul class="social">
+          <li><a href="#fb" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+          <li><a href="#ig" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+          <li><a href="#tw" aria-label="Twitter"><svg class="icon" aria-hidden="true"><use href="#i-twitter"/></svg></a></li>
+        </ul>
+        <ul class="top-meta">
+          <li class="top-phone">
+            <a href="tel:+14237076900"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span>423-707-6900</span></a>
+          </li>
+          <li class="top-mail">
+            <a href="mailto:mike@mikesmeatshack.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>mike@mikesmeatshack.com</span></a>
+          </li>
+          <li>
+            <span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Wed-Sat 11am-8pm</span></span>
+          </li>
+        </ul>
       </div>
     </div>
 
-    <div class="hero-section">
-      <div class="space-small">
-        <div class="container">
-          <div class="row align-items-center">
-            <div class="col-xl-5 col-lg-5 col-md-6 col-12">
-              <div class="hero-caption">
-                <h1 class="hero-title">Home of the<br>magical meats.</h1>
-                <p class="hero-text">Come try some of our famous meats, only at Mike's Meatshack™ and participating partners.</p> 
-                <div id="hero-button">
-                  <a href="https://meatshack.bigcartel.com/product/mikes-meatshack-shirt" target="_blank" class="btn btn-primary">Get the shirt</a>
-                </div>
-              </div>
-            </div>
-            <div class="col-xl-7 col-lg-7 col-md-6 col-12">
-              <div class="hero-shirts" aria-hidden="true">
-                <img class="hero-shirt shirt-back" src="images/shirt-butter-back.png" alt="">
-                <img class="hero-shirt shirt-mid" src="images/shirt-white-back.png" alt="">
-                <img class="hero-shirt shirt-front" src="images/shirt-white-front.png" alt="">
-              </div>
-            </div>
-          </div>
-        </div>
+    <div class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#top">
+          <img src="images/logo-red.png" width="1000" height="265" alt="">
+          <span class="sr-only">Mike's Meatshack</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="nav-toggle-bars" aria-hidden="true"></span>
+          <span class="sr-only">Menu</span>
+        </button>
+        <ul class="nav-links" id="site-nav">
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
       </div>
     </div>
+  </header>
 
-    <div class="space-medium menu-spacer">
-      <div class="container">
-        <div class="row">
-          <div class="col-xl-12 col-lg-12 col-md-12 col-12">
-            <div class="section-title text-center">
-              <h1 class="anchor">Our menu<span id="menu"></span></h1>
-              <h5>Healthy &amp; delicious nutrition</h5>
-            </div>
-          </div>
-          <div class="col-xl-4 col-lg-4 col-md-6 col-12">
-            <div class="menu-block mb40">
-              <div class="menu-head">
-                <h2 class="menu-title"><span class="menu-icon"><img class="sm-icons" src="images/patty.png"></span>Mike's Patty</h2>
-              </div>
-              <div class="menu-list">
-                <ul class="listnone-menu">
-                  <li>Flawlessly pressed and seared, Mike's smash burger is made with top-quality, never frozen beef. Served with american cheese, pickles, and Mike's special sauce. You will never experience another smash patty like this.</li>
-                  <li>Served w/ chips & drink .......... <span class="meta-price">$7.99</span></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div class="col-xl-4 col-lg-4 col-md-6 col-12">
-            <div class="menu-block mb60">
-              <div class="menu-head">
-                <h2 class="menu-title"><span class="menu-icon"><img class="sm-icons" src="images/sammy.png"></span>Mike's Sammy</h2>
-              </div>
-              <div class="menu-list">
-                <ul class="listnone-menu">
-                  <li>Mike's sandwich is served with one-of-a-kind, salt-cured smoked beef brisket that is specially sourced from his cousins up North. Served with mustard and a little love, this sandwich is gonna have you beggin' for more.</li>
-                  <li>Served w/ chips & drink .......... <span class="meta-price">$7.99</span></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div class="col-xl-4 col-lg-4 col-md-6 col-12 mb30">
-            <div class="menu-block mb60">
-              <div class="menu-head"> 
-                <h2 class="menu-title"><span class="menu-icon"><img class="sm-icons" src="images/doggy.png"></span>Mike's Doggy</h2>
-              </div>
-              <div class="menu-list">
-                <ul class="listnone-menu">
-                  <li>This isn't no ordinary hotdog. Mike's dog uses premium beef that is butterfly pan-seared to flavor perfection. Served with mustard, Mike's special sauce, and homemade relish. This is one dog you can't skip out on.</li>
-                  <li>Served w/ beans & drink .......... <span class="meta-price">$6.99</span></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div class="col-xl-12 col-lg-12 col-md-12 col-12 text-center"><a onclick="orderNow()" class="btn btn-primary">Order now</a></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="space-medium bg-second service-spacer">
-      <div class="container">
-        <div class="row">
-          <div class="col-xl-12 col-lg-12 col-md-12 col-12">
-            <div class="section-title-2 text-center">
-              <h1 class="anchor">Our services<span id="services"></span></h1>
-              <h5>For every type of occation</h5>
-            </div>
-          </div>
-          <div class="col-xl-4 col-lg-4 col-md-6 col-12">
-            <div class="service-block mb40">
-              <div class="service-img"> <img src="images/service-1.jpg" class="img-fluid" alt="">
-              </div>
-               <h2 class="service-title"> <span href="#bd" class="title-2">Birthday parties</span> </h2>
-            </div>
-          </div>
-          <div class="col-xl-4 col-lg-4 col-md-6 col-12">
-            <div class="service-block mb40">
-              <div class="service-img"> <img src="images/service-2.jpg" class="img-fluid" alt="">
-              </div>
-               <h2 class="service-title"> <span href="#cs" class="title-2">Catering service</span> </h2>
-            </div>
-          </div>
-          <div class="col-xl-4 col-lg-4 col-md-6 col-12">
-            <div class="service-block mb40">
-              <div class="service-img"> <img src="images/service-3.jpg" class="img-fluid" alt="">
-              </div>
-               <h2 class="service-title"> <span class="title-2">Wedding day</span> </h2>
-            </div>
+  <main id="content">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Home of the<br>magical meats.</h1>
+          <p>Come try some of our famous meats, only at Mike's Meatshack™ and participating partners.</p>
+          <div class="hero-actions">
+            <a class="btn btn-cream" href="#menu">See the menu</a>
+            <a class="btn" href="https://meatshack.bigcartel.com/product/mikes-meatshack-shirt" target="_blank" rel="noopener">Get the shirt</a>
           </div>
         </div>
-      </div>
-    </div>
-
-    <div class="space-medium review-spacer">
-      <div class="container">
-        <div class="row">
-          <div class="col-xl-12 col-lg-12 col-md-12 col-12">
-            <div class="section-title text-center">
-              <h1 class="anchor">Our Reviews<span id="reviews"></span></h1>
-              <h5>We appreciate all of our customers &amp; their opinions</h5>
-            </div>
-          </div>
-          <div class="col-xl-4 col-lg-4 col-md-6 col-12">
-            <div class="testimonial-block pinside30 bg-white outline mb30">
-              <div class="testimonial-img">
-                <img src="images/user-1.jpg" class="img-fluid rounded-circle" alt="">
-              </div>
-              <div class="testimonial-text">
-                <p>"I can't imagine a world without the Meat Club™. It has opened my eyes to the wonderful world of meats."</p>
-              </div>
-              <div class="testimonial-name">Candice Fitt</div>
-              <div class="testimonial-meta">(meat club™ member)</div>
-            </div>
-          </div>
-          <div class="col-xl-4 col-lg-4 col-md-6 col-12">
-            <div class="testimonial-block pinside30 bg-white outline mb30">
-              <div class="testimonial-img">
-                <img src="images/user-2.jpg" class="img-fluid rounded-circle" alt="">
-              </div>
-              <div class="testimonial-text">
-                <p>"Working for Mike's Meatshack™ has completely changed my life. I have peaked and am satisified."</p>
-              </div>
-              <div class="testimonial-name">James Welsh</div>
-              <div class="testimonial-meta">(regional manager)</div>
-            </div>
-          </div>
-          <div class="col-xl-4 col-lg-4 col-md-6 col-12">
-            <div class="testimonial-block pinside30 bg-white outline mb30">
-              <div class="testimonial-img">
-                <img src="images/user-3.jpg" class="img-fluid rounded-circle" alt="">
-              </div>
-              <div class="testimonial-text">
-                <p>"God, I'm in love with this place. If there is ever a Mike's Meatshack™ religion, I'd be the first to join."</p>
-              </div>
-              <div class="testimonial-name">Wilma Bowls</div>
-              <div class="testimonial-meta">(Loyal customer)</div>
-            </div>
-          </div>
+        <div class="hero-stage" aria-hidden="true">
+          <img class="shirt shirt-front" src="images/shirt-white-front.png" alt="">
+          <img class="shirt shirt-back" src="images/shirt-butter-back.png" alt="">
+          <img class="shirt shirt-mid" src="images/shirt-white-back.png" alt="">
         </div>
       </div>
-    </div>
+    </section>
+    <div class="scallop scallop-yellow" aria-hidden="true"></div>
 
-    <div class="cta-block">
-      <div class="container">
-        <div class="row">
-          <div class="col-xl-12 col-lg-12 col-md-12 col-12">
-            <h1 class="cta-title">Get the official shirt!</h1>
-            <p class="cta-text">Want to experience more than all of the meats we have to offer? Get the official Mike's Meatshack™ shirt below!</p> <a href="https://meatshack.bigcartel.com/product/mikes-meatshack-shirt" target="_blank" class="btn btn-white">Get the shirt now</a> 
-          </div>
+    <section class="band" id="menu">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Our menu</h2>
+          <p class="script">Healthy &amp; delicious nutrition</p>
         </div>
-      </div>
-    </div>
-
-    <div class="footer">
-      <div class="container">
-        <div class="row">
-          <div class="col-xl-5 col-lg-5 col-md-5 col-12">
-            <div class="footer-widget">
-              <h2 class="footer-title mt60">Our mission</h2>
-              <p class="pr-5">Since the dawn of time, meat has been the most sought after form of nutrition for mankind. We are extremely proud and happy to serve all who demand the most premium of meats.</p>
-              <div class="footer-social mb30">
-                <ul class="listnone-foot">
-                  <li><a href="#fb"><i class="bi bi-facebook"></i></a></li>
-                  <li><a href="#ig"><i class="bi bi-instagram"></i></a></li>
-                  <li><a href="#tw"><i class="bi bi-twitter"></i></a></li>
-                </ul>
+        <div class="card-grid">
+          <article class="dish">
+            <div class="dish-shot">
+              <div class="dish-photo">
+                <img src="images/patty.jpg" width="1400" height="1120" alt="Smash burger with american cheese on a toasted bun">
               </div>
             </div>
-          </div>
-
-          <div class="col-xl-2 col-lg-2 col-md-2 col-12">
-            
-          </div>
-
-          <div class="col-xl-5 col-lg-5 col-md-5 col-12" id="contact">
-            <div class="footer-widget footer-contact">
-              <h2 class="footer-title mt60">Our contacts</h2>
-              <ul class="listnone-foot">
-                <li><i class="bi bi-geo-alt" style="margin: 8px 0 0 0;"></i><p>3208 Rossville Blvd, <br>Chattanooga TN 37407</p></li>
-                <li><i class="bi bi-telephone"></i><p>423-707-6900</p></li>
-                <li><i class="bi bi-envelope"></i><p>mike@mikesmeatshack.com</p></li>
-              </ul>
+            <div class="dish-head">
+              <h3>MIKE'S PATTY</h3>
+              <p class="price">$7.99</p>
             </div>
-          </div>
+            <p>Flawlessly pressed and seared, Mike's smash burger is made with top-quality, never frozen beef. Served with american cheese, pickles, and Mike's special sauce. You will never experience another smash patty like this.</p>
+            <p class="with">Served w/ chips &amp; drink</p>
+          </article>
+          <article class="dish">
+            <div class="dish-shot">
+              <div class="dish-photo">
+                <img src="images/sammy.jpg" width="1400" height="1120" alt="Tall smoked brisket sandwich with mustard on rye">
+              </div>
+            </div>
+            <div class="dish-head">
+              <h3>MIKE'S SAMMY</h3>
+              <p class="price">$7.99</p>
+            </div>
+            <p>Mike's sandwich is served with one-of-a-kind, salt-cured smoked beef brisket that is specially sourced from his cousins up North. Served with mustard and a little love, this sandwich is gonna have you beggin' for more.</p>
+            <p class="with">Served w/ chips &amp; drink</p>
+          </article>
+          <article class="dish">
+            <div class="dish-shot">
+              <div class="dish-photo">
+                <img src="images/doggy.jpg" width="1400" height="1120" alt="Butterflied beef hot dog in a toasted bun">
+              </div>
+            </div>
+            <div class="dish-head">
+              <h3>MIKE'S DOGGY</h3>
+              <p class="price">$6.99</p>
+            </div>
+            <p>This isn't no ordinary hotdog. Mike's dog uses premium beef that is butterfly pan-seared to flavor perfection. Served with mustard, Mike's special sauce, and homemade relish. This is one dog you can't skip out on.</p>
+            <p class="with">Served w/ beans &amp; drink</p>
+          </article>
+        </div>
+        <p class="center">
+          <button class="btn" type="button" data-order>Order now</button>
+        </p>
+      </div>
+    </section>
+
+    <div class="scallop scallop-cream" aria-hidden="true"></div>
+    <section class="band band-yellow" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Our services</h2>
+          <p class="script">For every type of occasion</p>
+        </div>
+        <div class="card-grid services">
+          <article class="service">
+            <div class="tilt">
+              <div class="family">
+                <img src="images/service-1.jpg" width="1100" height="1100" alt="A butcher in a red polo standing between hanging loops of sausage">
+                <p class="tag tag-red">Say "Hi Koschei!"</p>
+              </div>
+            </div>
+            <h3>BIRTHDAY PARTIES</h3>
+          </article>
+          <article class="service">
+            <div class="tilt">
+              <div class="family">
+                <img src="images/service-2.jpg" width="1100" height="1100" alt="A single chair sitting in a shaft of light inside an empty warehouse">
+                <p class="tag tag-yellow">Starting at $0</p>
+              </div>
+            </div>
+            <h3>CATERING SERVICE</h3>
+          </article>
+          <article class="service">
+            <div class="tilt">
+              <div class="family">
+                <img src="images/service-3.jpg" width="1100" height="1100" alt="Muddy rugby players wrestling for the ball">
+                <p class="tag tag-red">Includes rain insurance</p>
+              </div>
+            </div>
+            <h3>WEDDING DAY</h3>
+          </article>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="tiny-footer">
-      <div class="container">
-        <div class="row">
-          <div class="col-xl-12 col-lg-12 col-md-12 col-12">Copyright Mike's Meatshack, 2020 - <script>document.write(new Date().getFullYear())</script>.</div>
+    <section class="band" id="reviews">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Our reviews</h2>
+          <p class="script">We appreciate all of our customers &amp; their opinions</p>
+        </div>
+        <div class="card-grid">
+          <article class="review polaroid">
+            <div class="portrait">
+              <img src="images/user-1.jpg" width="900" height="900" alt="Candice Fitt">
+              <p class="tag tag-yellow">Meat Club™ Member</p>
+            </div>
+            <h3>Candice Fitt</h3>
+            <blockquote><p>"I can't imagine a world without the Meat Club™. It has opened my eyes to the wonderful world of meats."</p></blockquote>
+          </article>
+          <article class="review polaroid">
+            <div class="portrait">
+              <img src="images/user-2.jpg" width="900" height="900" alt="James Welsh">
+              <p class="tag tag-red">Regional Manager</p>
+            </div>
+            <h3>James Welsh</h3>
+            <blockquote><p>"Working for Mike's Meatshack™ has completely changed my life. I have peaked and am satisfied."</p></blockquote>
+          </article>
+          <article class="review polaroid">
+            <div class="portrait">
+              <img src="images/user-3.jpg" width="900" height="900" alt="Wilma Bowls">
+              <p class="tag tag-yellow">Loyal Customer</p>
+            </div>
+            <h3>Wilma Bowls</h3>
+            <blockquote><p>"God, I'm in love with this place. If there is ever a Mike's Meatshack™ religion, I'd be the first to join."</p></blockquote>
+          </article>
         </div>
       </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <h2>GET THE OFFICIAL SHIRT!</h2>
+        <p>Want to experience more than all of the meats we have to offer? Get the official Mike's Meatshack™ shirt below!</p>
+        <a class="btn btn-cream" href="https://meatshack.bigcartel.com/product/mikes-meatshack-shirt" target="_blank" rel="noopener">Get the shirt now</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="wrap footer-grid">
+      <div>
+        <h2>Our mission</h2>
+        <p>Since the dawn of time, meat has been the most sought after form of nutrition for mankind. We are extremely proud and happy to serve all who demand the most premium of meats.</p>
+        <ul class="social">
+          <li><a href="#fb" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+          <li><a href="#ig" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+          <li><a href="#tw" aria-label="Twitter"><svg class="icon" aria-hidden="true"><use href="#i-twitter"/></svg></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Our contacts</h2>
+        <ul class="contact-list">
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+            <a href="tel:+14237076900">423-707-6900</a>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+            <a href="mailto:mike@mikesmeatshack.com">mike@mikesmeatshack.com</a>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
+            <span>Wed-Sat 11am-8pm</span>
+          </li>
+        </ul>
+      </div>
     </div>
+  </footer>
+  <div class="tiny">Copyright Mike's Meatshack, 2020–<span id="year"></span>.</div>
 
-    <script>
-    function orderNow() {
-      alert("Mike's Meatshack is currently unavailable for online orders. Please call or visit your local Mike's Meatshack.");
-    }
-    </script>
+  <dialog class="order-dialog" id="order-dialog" aria-labelledby="order-title">
+    <h2 id="order-title">Order now</h2>
+    <p>Mike's Meatshack is currently unavailable for online orders. Please call or visit your local Mike's Meatshack.</p>
+    <form method="dialog">
+      <button class="btn" type="submit">Got it</button>
+    </form>
+  </dialog>
 
-  </body>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const toggle = document.querySelector(".nav-toggle");
+    const links = document.querySelector(".nav-links");
+    toggle.addEventListener("click", () => {
+      const open = links.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    links.addEventListener("click", (event) => {
+      if (event.target.closest("a")) {
+        links.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    const dialog = document.getElementById("order-dialog");
+    document.querySelectorAll("[data-order]").forEach((button) => {
+      button.addEventListener("click", () => dialog.showModal());
+    });
+    dialog.addEventListener("click", (event) => {
+      const rect = dialog.getBoundingClientRect();
+      const inside = event.clientX >= rect.left && event.clientX <= rect.right && event.clientY >= rect.top && event.clientY <= rect.bottom;
+      if (!inside) dialog.close();
+    });
+  </script>
+</body>
 </html>

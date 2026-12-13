@@ -344,6 +344,11 @@ a { color: inherit; }
   transform: rotate(-3deg);
   animation: floaty 5.6s ease-in-out infinite;
 }
+@media (min-width: 981px) {
+  .shirt-front { left: -1%; top: 5%; }
+  .shirt-back { left: 28%; top: 30%; }
+  .shirt-mid { left: 52%; top: 48%; }
+}
 @keyframes floaty {
   50% { translate: 0 -12px; }
 }
@@ -698,6 +703,8 @@ a { color: inherit; }
   .top-phone span { font-size: 0; }
 }
 @media (max-width: 820px) {
+  .wrap { width: min(1120px, calc(100% - 2.5rem)); }
+
   .nav-toggle { display: inline-flex; }
   .nav-links {
     display: none;
@@ -707,23 +714,52 @@ a { color: inherit; }
     right: 0;
     z-index: 30;
     flex-direction: column;
-    gap: 0.15rem;
-    padding: 0.45rem 1rem 0.9rem;
+    align-items: stretch;
+    gap: 0;
+    padding: 0.35rem 0 0.55rem;
     background: var(--cream);
     border-bottom: var(--line);
   }
   .nav-links.is-open { display: flex; }
-  .nav-links a { font-size: 1rem; }
+  .nav-links li { width: 100%; }
+  .nav-links a {
+    display: block;
+    width: 100%;
+    padding: 0.85rem 1.25rem;
+    border-radius: 0;
+    font-size: 1rem;
+  }
+  .nav-links a:hover,
+  .nav-links a:focus-visible {
+    border-color: transparent;
+    box-shadow: none;
+  }
+
+  .hero-stage { display: none; }
+  .hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: calc(100svh - 7.6rem);
+    min-height: calc(100dvh - 7.6rem);
+  }
+  .hero-grid { padding: 1.75rem 0 2rem; }
+  .hero-copy { padding-top: 0; }
+  .hero-actions { justify-content: center; }
+
   .section-head { flex-direction: column; align-items: center; text-align: center; }
   .script { text-align: center; max-width: 22rem; }
 }
 
 @media (max-width: 680px) {
-  .wrap { width: min(1120px, calc(100% - 1.5rem)); }
   .topbar { font-size: 0.78rem; }
   .top-meta { gap: 0.7rem; }
   .brand img { height: 54px; }
   .nav-inner { min-height: 4.6rem; }
+  .hero {
+    min-height: calc(100svh - 6.6rem);
+    min-height: calc(100dvh - 6.6rem);
+  }
   .hero-stage { height: 620px; }
   .shirt { width: 64%; }
   .shirt-mid { left: 34%; top: 54%; }
